@@ -17,7 +17,7 @@ Bem vindo ao wiki do Sistema de Trânsito em C
 + Miscelânea: Código de C99 não é permitido. ***Sujeito a abertura de issue pelo github***!!! 
 
 # Contributors
-    + Mateus Pereira (http://github.com/Mathousbr)
+	+ Mateus Pereira (http://github.com/MateusBMP)
 	+ Wykthor Cavalcante (https://github.com/wykthor-btracker)
 
 # Tarefas de implementação e deadlines
